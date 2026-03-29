@@ -1,0 +1,13 @@
+[project]
+name = "image-splitter"
+version = "0.1.0"
+description = "Split an image into a 3×3 grid of tiles sized for 8.5×11\" poster printing."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.1",
+    "pillow>=12.1.1",
+]
+
+[project.scripts]
+image-splitter = "main:main"
